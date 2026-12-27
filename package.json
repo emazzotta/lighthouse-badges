@@ -37,7 +37,7 @@
     "url": "https://github.com/emazzotta/lighthouse-badges.git"
   },
   "dependencies": {
-    "argparse": "3.0.4",
+    "argparse": "3.0.5",
     "badge-maker": "^6.0.0",
     "chrome-launcher": "1.2.3",
     "lighthouse": "^13.6.0"
